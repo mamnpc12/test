@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 	{
-		int a,b,c;
+		int a,b;
 		cin>>a>>b>>c;
 		if(a+b>c || a+c>b || b+c>a || a-b<c || a-c<b || b-c<a || b-a<c || c-a<b || c-b<a)
 			cout<<"day la mot tam giac";
